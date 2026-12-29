@@ -1,0 +1,16 @@
+name: SpawnerShop
+version: 1.0.0
+main: com.example.spawnershop.SpawnerShopPlugin
+api-version: '1.21'
+author: You
+depend: [Vault]
+softdepend: [WorldGuard]
+commands:
+  spawnershop:
+    description: Открыть магазин спавнеров
+    usage: /spawnershop
+    aliases: [sshop, spshop]
+    permission: spawnershop.use
+permissions:
+  spawnershop.use:
+    default: true
